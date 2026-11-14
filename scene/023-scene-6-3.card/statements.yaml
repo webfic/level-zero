@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 도윤을 공개적으로 이준의 편에 세워 서버 여론의 방패를 만든다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 현상금에 몰려든 유저 군중과 방송 커리어를 걸고 앞을 막아선 도윤
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도윤이 생방송으로 판정 유보 로그를 공개하며 시스템이 먼저 규정을 어겼다고 선언한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 쫓기는 자의 고립감에서, 공개적으로 곁에 서 준 동료에 대한 뜨거움으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 그 밤 현실의 이준에게 계정 신원 차단이 결재됐다는 민서의 긴급 문자가 꽂히는 데까지만 쓰고, 민서의 방문은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 규정을 어긴 시스템이라는 선언
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 군중 속 각성 NPC들의 침묵 시위
+  source:
+    origin: author
+    command: migrate 0.15

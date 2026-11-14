@@ -1,0 +1,45 @@
+- facet: description
+  value: 서울 외곽 반지하 원룸으로, 살림의 절반이 중고 풀다이브 캡슐이다(현실).
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: description
+  value: 벽에는 8년 전 황혼 길드 시절의 스크린샷 한 장이 유일한 장식으로 붙어 있다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 현실
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 생활
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 접속지점
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: time
+  value: 심야
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: weather
+  value: 실내
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 캡슐 냉각팬 소리와 보일러 배관이 식는 소리
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 파스 냄새와 눅눅한 벽지의 곰팡내
+  source:
+    origin: author
+    command: migrate 0.15

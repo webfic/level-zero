@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 결전의 무대에 오르며 헤임달의 최종 방어선을 돌파하기 시작한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 다리 위에 전개된 집행 병기 에인헤랴르 군단과 시간을 앞당긴 종료 프로토콜
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 채린과 도윤이 다리를 맡을 테니 관문은 혼자 가라며 이준을 앞으로 밀어 보낸다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 결전의 긴장에서, 동료에게 등을 맡기고 홀로 나아가는 자의 고요함으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 관문탑 꼭대기의 외눈빛이 홀로 달려오는 이준을 내려다보는 데까지만 쓰고, 헤임달과의 대면은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 앞당겨진 종료 시계
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 관문탑에서 내려다보는 외눈의 빛
+  source:
+    origin: author
+    command: migrate 0.15

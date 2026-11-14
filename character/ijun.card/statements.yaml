@@ -1,0 +1,89 @@
+- facet: description
+  value: 계정 생성 직후 레벨이 0에 고정되는 버그에 걸렸지만 계정을 지우지 않고 8년을 버텼다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: description
+  value: 레벨 대신 모든 숙련도가 무제한이라, 검술·대장기술·요리까지 몸으로 익힌 숙련만으로 싸운다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: description
+  value: 현실에서는 택배 상하차로 생계를 잇는 스물아홉, 게임 안에서만 이름이 있는 사람이었다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 스킬을 쓰기 전에 반드시 손목을 한 바퀴 돌린다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 남의 호의를 받으면 갚을 방법부터 계산한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 시스템 메시지보다 NPC의 표정을 먼저 읽는다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: voice
+  value: 짧게 결론부터 말하고 이유는 물어야 덧붙인다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: voice
+  value: 자조 섞인 농담으로 진심을 덮는 버릇이 있다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: desire
+  value: 8년을 버틴 이 세계가 진짜였다고 증명하고 싶다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: desire
+  value: 서비스 종료로부터 NPC들의 세계를 지키고 싶다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: gamename
+  value: 제로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 태그
+  value: 레벨0, 숙련도무제한, 언더독
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 레벨 0의 정체
+  value: 레벨 0은 버그가 아니라 초기 개발자가 관리자 키를 숨겨 넘긴 봉인이며, 숙련 서명으로만 열린다
+  revealFrom: 0c5ed267-fc29-5341-9028-3ac5bf2cbc69
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 계정 생성일
+  value: 이준의 계정은 서버 오픈 전날 개발자 DB에 만들어진 유일한 테스트 계정이다
+  revealFrom: cf7318bd-6a95-5bb1-b17a-f642aa81c4ae
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 숙련도 무제한
+  value: 레벨 0의 대가로 모든 숙련도가 상한 없이 오르며, 시스템 표기 상한을 넘기면 측정 불가로 뜬다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 잠적 이력
+  value: 8년 전 황혼의 부길드마스터였던 이준은 말없이 잠적했고, 채린에게 그 이유를 아직 말하지 못했다
+  revealFrom: 6a59faed-f94e-57e0-accb-06132d318014
+  source:
+    origin: author
+    command: migrate 0.15

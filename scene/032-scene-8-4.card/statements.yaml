@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 존속한 세계의 새 질서를 보여 주고 이준의 8년에 결말을 준다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 상업 서비스의 공식 종료라는 현실과 남겨진 세계에 대한 작별 아닌 작별
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 이준의 상태창에 처음으로 숫자가 뜬다. 레벨 1. 봉인이 풀린 계정이 이제야 첫걸음을 시작한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 끝을 지켜본 먹먹함에서, 로그아웃이 두렵지 않은 홀가분한 충만으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 이준이 채린에게 내일 또 접속하겠다고 약속하고 로그아웃하는 빛 속에 광장의 소음이 오래 남는 데까지 쓰고 이야기를 닫는다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 레벨 1이라는 새로운 시작
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 도서관에 꽂힌 완결되지 않은 책
+  source:
+    origin: author
+    command: migrate 0.15

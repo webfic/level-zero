@@ -1,0 +1,60 @@
+- facet: description
+  value: 룬가르드 대장간을 지키는 드워프 대장장이로, 이준의 8년 단골 NPC다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: description
+  value: 종료 공지가 뜬 날부터 스크립트에 없는 '공지 이전'의 일들을 기억하기 시작한 첫 각성 NPC다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: description
+  value: 자신의 기억 어딘가에 남이 심어 둔 조각이 있다는 사실을 스스로 두려워한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 마음이 흔들리면 망치질 박자가 어긋난다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 손님의 무기를 보면 주인의 버릇까지 알아맞힌다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: voice
+  value: 쇠와 불에 빗댄 비유로 말한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: voice
+  value: 걱정이 깊을수록 목소리가 낮고 느려진다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: desire
+  value: 어제의 손님을 내일도 기억하는 존재로 남고 싶다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 태그
+  value: NPC, 첫각성, 대장장이
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 첫 각성
+  value: 브로크는 종료 공지일부터 스크립트 밖의 일을 기억하기 시작한 첫 각성 NPC다
+  revealFrom: f73273ad-30bb-5b0d-8523-772a75924107
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 심긴 기억의 출처
+  value: 브로크의 기억에 심긴 낯선 조각은 초기 개발자가 남긴 봉인 기록이다
+  revealFrom: fb4a7ca8-ef54-5045-b4f7-032614a6159c
+  source:
+    origin: author
+    command: migrate 0.15

@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 헤임달의 반격을 개시해 이준을 세계의 공적으로 모는 위기를 세운다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 계정 삭제를 선고하는 헤임달의 공개 재판과 군중 앞에 홀로 선 이준의 항변
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 삭제 집행이 원인 불명으로 세 번 연속 실패하고, 헤임달이 처음으로 판정을 유보한 채 물러난다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 공개 처형대의 공포에서, 내 계정에 숨은 무언가가 나를 지킨다는 확신으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 미완의 판정문이 공개 로그로 박제되고 이준이 길드 하우스로 발길을 돌리는 데까지만 쓰고, 하우스 봉쇄는 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 세 번 실패한 삭제 집행
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 판정 유보라는 전례 없는 로그
+  source:
+    origin: author
+    command: migrate 0.15

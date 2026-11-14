@@ -1,0 +1,45 @@
+- facet: description
+  value: 룬가르드 성벽 쪽 언덕에 선 길드 '황혼'의 3층 석조 저택으로, 지금은 채린 혼자 지킨다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: description
+  value: 전성기의 레이드 전리품과 단체 초상화가 먼지 한 톨 없이 관리되어 있다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 길드
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 거점
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 재회
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: time
+  value: 밤
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: weather
+  value: 실내
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 빈 회의 탁자 위 램프 기름 타는 냄새
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 벽난로 장작이 무너지는 소리와 오래된 카펫의 감촉
+  source:
+    origin: author
+    command: migrate 0.15

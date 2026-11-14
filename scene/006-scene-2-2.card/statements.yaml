@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 레벨 0의 대가인 숙련도 무제한의 실체와 한계를 구체적으로 보여 준다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 수치로 전력을 계산하려는 채린의 공략식과 수치 밖에서 싸워 온 이준의 몸
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 이준의 검술 숙련이 시스템 표기 상한을 넘겨 측정 불가로 뜨고, 브로크만 그 경지를 알아본다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 시험대에 오른 불편함에서, 8년의 축적을 처음 인정받는 뿌듯함으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 정리하던 브로크가 각성 NPC들 사이에 도는 경매장의 이상한 매물 소문을 꺼내는 데까지만 쓰고, 경매장 방문은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 측정 불가로 뜨는 숙련치
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 브로크가 만든 무명검
+  source:
+    origin: author
+    command: migrate 0.15

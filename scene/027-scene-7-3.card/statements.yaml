@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 최종 레이드를 개시해 세 사람의 합으로 전반 구간을 돌파한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 인원 미달의 공략대와 빙벽마다 배치된 서리 거인 전위 부대
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 협곡의 몬스터들이 각성한 채 조직적으로 길을 막으면서도, 셋을 죽이지 않고 시험하고 있다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 총력전의 비장함에서, 세계 자체가 우리를 시험한다는 서늘한 깨달음으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 협곡 밑에서 올라온 심장 박동이 빙벽을 울리고 셋이 마지막 빙벽 앞에 서는 데까지만 쓰고, 최심부 우두머리와의 전투는 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 죽이지 않는 시험의 진형
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 협곡 밑에서 올라오는 심장 박동
+  source:
+    origin: author
+    command: migrate 0.15

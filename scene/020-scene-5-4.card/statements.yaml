@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 얼음 협곡 공략을 위한 이준·채린·도윤 삼자 동맹을 성립시킨다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 최초 클리어 기록을 원하는 도윤의 조건과 시나리오의 존재를 숨겨야 하는 두 사람
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도윤이 정보 비대칭을 간파하고도, 기록 전부를 양보하는 대신 진실을 알려 달라는 조건을 내민다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 패를 숨기는 경계심에서, 경쟁자를 동료로 받아들이는 결단으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 그날 밤 도서관 개방의 흔적이 시스템 로그에 잡혀 헤임달에게 보고되는 데까지만 쓰고, 헤임달의 반격은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 진실을 원하는 도윤의 조건
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 작전표에 남긴 빈 자리 하나
+  source:
+    origin: author
+    command: migrate 0.15

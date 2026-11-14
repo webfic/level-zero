@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 헤임달을 등장시켜 감시의 시선을 세우고 이준을 관찰 대상으로 표시한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 구역을 이탈한 브로크를 회수하려는 시스템과 그를 감싸는 이준
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 헤임달의 공개 경고문이 광장의 수많은 유저 중 이준 한 명만을 이름으로 지목한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 결심의 열기에서, 거대한 시선 아래 놓였다는 압박감으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 브로크를 대장간에 데려다주고 돌아서는 길에 채린의 제안을 받아들이기로 마음을 굳히는 데까지만 쓰고, 길드 하우스 방문은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 헤임달의 관찰 대상 지정
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 구역 이탈이 가능해진 NPC
+  source:
+    origin: author
+    command: migrate 0.15

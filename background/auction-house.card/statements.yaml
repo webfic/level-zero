@@ -1,0 +1,45 @@
+- facet: description
+  value: 룬가르드 상업지구의 반원형 경매홀로, 서버의 모든 희귀품이 마지막으로 거쳐 가는 곳이다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: description
+  value: 종료 공지 이후 매물이 쏟아져, 세계의 유산이 헐값에 낙찰되는 장이 되었다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 상업
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 거래
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 단서
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: time
+  value: 오후
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: weather
+  value: 실내
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 경매인의 낭독과 호가 종이 울리는 소리
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 오래된 양피지와 향유 냄새
+  source:
+    origin: author
+    command: migrate 0.15

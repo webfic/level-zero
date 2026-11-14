@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 기록의 도서관과 사서의 존재를 암시하는 중간 단서를 획득한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 결정을 지키는 수호 정령들과 해독이 끝날 때까지 버텨야 하는 두 사람
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 결정 속 영상에 책을 안은 소녀가 스치고, 그 아이는 영상 밖의 이준과 정확히 눈을 맞춘다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 공략의 몰입에서, 기록 너머에서 누가 나를 본다는 기시감으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 남은 잿더미가 최심부로 가는 길을 가리키고 두 사람이 보스 방을 향해 내려가는 데까지만 쓰고, 보스 방 앞을 막아선 도윤은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 책을 안은 소녀의 눈맞춤
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 도서관이라 불리는 서고의 그림자
+  source:
+    origin: author
+    command: migrate 0.15

@@ -1,0 +1,45 @@
+- facet: description
+  value: 판교 사옥 12층, 아스가르드 온라인 운영팀의 파티션 사무실이다(현실).
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: description
+  value: 벽면 모니터에 서버 지표가 흐르고, 종료 공지 이후 절반의 자리가 비어 있다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 현실
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 운영사
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 내부자
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: time
+  value: 야근 시간
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: weather
+  value: 실내
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 서버실 공조기의 낮은 소음과 식은 커피 냄새
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 모니터 불빛만 남은 사무실의 푸른 어둠
+  source:
+    origin: author
+    command: migrate 0.15

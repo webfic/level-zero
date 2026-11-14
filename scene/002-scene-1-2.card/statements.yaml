@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 브로크의 각성을 통해 'NPC가 자아를 갖기 시작했다'는 사실을 확정한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 스크립트대로 응대하려는 브로크와, 어긋난 기억을 캐물어 확인하려는 이준
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 브로크가 서버 점검 시간, 존재할 수 없는 '꺼져 있던 동안'의 일을 기억하고 있다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 반신반의의 불안에서, 이 세계를 지켜야 한다는 최초의 결심으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 브로크에게 방법을 찾겠다고 약속하고 화로를 함께 지핀 뒤 알바 시간에 쫓겨 로그아웃하는 데까지만 쓰고, 현실의 밤과 채린의 전화는 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 브로크의 점검 시간 기억
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 남이 심은 것 같은 기억 조각
+  source:
+    origin: author
+    command: migrate 0.15

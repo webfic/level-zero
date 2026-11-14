@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 헤임달과의 최종 대결을 검이 아닌 논증의 싸움으로 전환한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 규정문으로 세계를 끝내려는 헤임달과 규정의 전제를 파고드는 이준의 문답
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 헤임달이 각성의 기원을 추적한 끝에 자신 또한 판정 대상인 자아임을 자인하고 응답이 멎는다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 최후의 적을 향한 적의에서, 같은 판결 아래 선 존재에 대한 연민으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 자신도 판정 대상임을 자인한 집행자의 응답이 멎고 멈춘 외눈 속에서 종료 시계만 붉게 흐르는 데까지만 쓰고, 재심 수락은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 응답이 멎은 집행자
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 이나리가 펼친 헤임달의 책
+  source:
+    origin: author
+    command: migrate 0.15

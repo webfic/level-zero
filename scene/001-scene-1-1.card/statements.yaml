@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 종료 공지로 세계의 시한을 박고, 레벨 0 이준이 어떤 존재인지 보여 준다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 공황에 빠진 광장의 소란 속, 랭커 발키리가 레벨 0을 조롱하며 시비를 건다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 공지가 뜬 순간 광장의 모든 NPC가 반 박자 멈췄고, 그걸 본 사람은 이준뿐이다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 익숙한 무력감에서, 무언가 잘못 돌아간다는 서늘한 직감으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 이준이 공지문 끝의 낯선 룬을 자기 시야에서만 확인하고 대장간을 향해 광장을 벗어나는 데까지만 쓰고, 브로크와의 대면은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: NPC들의 반 박자 정지
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 공지문 끝의 낯선 룬 한 글자
+  source:
+    origin: author
+    command: migrate 0.15

@@ -1,0 +1,52 @@
+- facet: description
+  value: 서버 오픈 이래 아무도 클리어하지 못한 최북단 대협곡 레이드 지역이다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: description
+  value: 협곡 최심부에는 서리 거인 우두머리가 잠들어 있고, 히든 시나리오의 마지막 조건이 얼음 밑에 봉인되어 있다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 레이드
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 최종시험
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 미답파
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: time
+  value: 새벽
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: weather
+  value: 눈보라
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 살을 긋는 바람과 빙벽이 갈라지는 굉음
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 숨을 들이쉴 때마다 코끝에 맺히는 얼음 냄새
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 미답파 조건
+  value: 얼음 협곡은 서버 유일의 미답파 레이드로, 클리어가 관리자 키 각성의 두 번째 조건이다
+  revealFrom: 580e1c56-e1c0-5695-ba30-658457b138bb
+  source:
+    origin: author
+    command: migrate 0.15

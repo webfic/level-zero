@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 발키리와의 경쟁 구도를 세우고 기록 조각을 이준 쪽에 귀속시킨다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 최초 클리어 기록이 걸린 도윤의 자금력과 이준·채린의 배수진 입찰
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 낙찰된 기록 조각이 이준의 손에서만 글자를 드러내고, 첫 줄에 그의 계정 생성일이 적혀 있다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 경쟁의 승부욕에서, 단서가 처음부터 자신을 향해 있었다는 전율로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 기록 조각이 세계수 던전 최심부의 좌표를 지도 위에 새기는 데까지만 쓰고, 던전 진입은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 계정 생성일이 적힌 첫 줄
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 낙찰자를 고른 듯한 조각
+  source:
+    origin: author
+    command: migrate 0.15

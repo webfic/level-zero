@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 레이드를 클리어해 관리자 키를 각성시키고 브로크의 기억 복선을 회수한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 무기를 얼리는 우두머리의 냉기와 전투 중에 검을 다시 벼려야 하는 브로크의 화로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 쓰러진 우두머리가 브로크에게 옛 이름으로 인사하고, 브로크의 심긴 기억이 개발자의 봉인 기록임이 드러난다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 사력을 다한 소진에서, 세계의 첫 기억과 이어졌다는 장엄함으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 각성한 관리자 키가 하늘 너머의 비프로스트를 가리키는 데까지만 쓰고, 다리 위의 결전은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 개발자의 봉인 기록인 심긴 기억
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 각성한 키가 가리키는 비프로스트
+  source:
+    origin: author
+    command: migrate 0.15

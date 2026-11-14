@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 현실 파트에서 운영사의 벽을 세우고 내부자 접촉 경로를 확보한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 유저 문의라는 정상 경로의 무력함과 시간이 줄어드는 카운트다운
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 채린이 업계 인맥으로 찾아낸 내부 제보자가 종료 결정 반대파였던 수석 GM 박민서다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 정공법이 막힌 답답함에서, 내부의 균열을 발견한 실낱같은 기대로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 전송 한 시간 만에 민서에게서 만나자는 답장이 도착하는 데까지만 쓰고, 사옥에서의 대면은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 반대 의견을 낸 수석 GM
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 문의 답변 속 이상한 자동 문구
+  source:
+    origin: author
+    command: migrate 0.15

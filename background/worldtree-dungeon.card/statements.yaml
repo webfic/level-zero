@@ -1,0 +1,45 @@
+- facet: description
+  value: 세계수 위그드라실의 뿌리 밑으로 파고드는 나선형 지하 던전이다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: description
+  value: 층을 내려갈수록 뿌리에 세계의 오래된 기록 조각이 호박(琥珀)처럼 박혀 있다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 던전
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 기록조각
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 공략
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: time
+  value: 밤
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: weather
+  value: 지하
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 수액 냄새와 뿌리가 삐걱이며 자라는 소리
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 발밑에서 올라오는 차고 습한 흙기운
+  source:
+    origin: author
+    command: migrate 0.15

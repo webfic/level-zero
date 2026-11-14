@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 브로크의 기억 공유로 도서관을 개방하고 NPC의 자아를 선택으로 증명한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 기억을 세계에 여는 공포를 견디는 브로크와, 문이 시험하는 기억의 진위
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 문이 읽어 낸 브로크의 기억 속에 대장간을 찾아온 낯선 개발자의 뒷모습이 찍혀 있다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 동료를 대가로 세우는 죄책감에서, 스스로 선택한 존재에 대한 경외로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 열린 대문의 빛이 세 사람을 삼키고 문턱 너머에서 서로 다른 서가로 흩어져 떨어지는 데까지만 쓰고, 도서관 안에서의 만남은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 기억 속 개발자의 뒷모습
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 문이 브로크를 부른 옛 호칭
+  source:
+    origin: author
+    command: migrate 0.15

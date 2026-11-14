@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 이준과 도윤을 정면으로 충돌시켜 서로의 방식을 확인하게 한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 스탯 극한의 서버 1위와 숙련 극한의 레벨 0, 결투와 보스전이 겹친 삼파전
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 결투 중 각성한 수문장 보스가 패턴을 버리자, 스탯이 아니라 이준의 숙련만이 대응한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 지지 않겠다는 오기에서, 방식이 다른 강함에 대한 상호 인정으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 도윤이 존댓말로 패배를 인정하고 다음을 기약하며 물러나는 데까지만 쓰고, 심장뿌리 기록의 해독은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 패턴을 버린 각성 보스
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 도윤의 어긋난 최초 클리어 집착
+  source:
+    origin: author
+    command: migrate 0.15

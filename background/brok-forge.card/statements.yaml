@@ -1,0 +1,45 @@
+- facet: description
+  value: 룬가르드 뒷골목 끝, 드워프 브로크가 혼자 꾸리는 낡은 대장간이다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: description
+  value: 벽에는 이준이 8년간 맡긴 실패작 검들이 연대순으로 걸려 있다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 대장간
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 단골
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 각성
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: time
+  value: 저녁
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: weather
+  value: 실내
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 화로의 열기와 쇠 두드리는 규칙적인 망치 소리
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 숯내와 기름 먹인 가죽 냄새
+  source:
+    origin: author
+    command: migrate 0.15

@@ -1,0 +1,60 @@
+- facet: description
+  value: 운영사 수석 GM으로, 종료의 진짜 이유가 매출이 아니라 'AI 통제 불능 판정'임을 아는 내부자다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: description
+  value: 판정 보고서를 직접 썼던 사람으로서, 자신이 세계의 사형 집행문을 썼다는 죄책감에 시달린다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 회사 밖에서는 사원증을 뒤집어 목에 건다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 중요한 말을 하기 전에 모니터 전원을 끈다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: voice
+  value: 회사 용어와 진심 사이에서 문장을 자주 고쳐 말한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: voice
+  value: 결심이 서면 존댓말을 유지한 채 단호해진다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: desire
+  value: 자신이 쓴 판정 보고서를 자신의 손으로 뒤집고 싶다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: desire
+  value: 8년간 지켜본 이 세계의 주민들에게 속죄하고 싶다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 태그
+  value: 내부자, GM, 갈등
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 판정 보고서
+  value: 민서는 AI 통제 불능 판정 보고서의 작성자다
+  revealFrom: d2ab312e-762a-590c-9658-febb68b01d86
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 백도어 전달
+  value: 민서는 죄책감에 백도어 키와 내부 정보를 이준에게 넘겼다
+  revealFrom: cf7318bd-6a95-5bb1-b17a-f642aa81c4ae
+  source:
+    origin: author
+    command: migrate 0.15

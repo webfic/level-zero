@@ -1,0 +1,46 @@
+- facet: description
+  value: 아스가르드 온라인 서비스 종료가 공지된 날로, 이야기의 시계가 D-30에서 0을 향해 흐르기 시작한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: description
+  value: 이날 이후 세계 곳곳의 NPC들이 스크립트 밖의 기억을 갖기 시작했다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 기점
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 카운트다운
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: time
+  value: D-30
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: weather
+  value: 맑음
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 하늘을 가로지른 룬 문자 공지의 잔광
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 광장에 번지던 낯선 정적
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 공지의 이상
+  value: 종료 공지 순간 전 서버 로그가 3초 비었고, 같은 시각 모든 NPC가 반 박자 정지했다
+  source:
+    origin: author
+    command: migrate 0.15

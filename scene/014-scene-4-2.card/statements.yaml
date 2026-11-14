@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 이준과 민서를 대면시켜 종료 사유가 매출이 아님을 처음 드러낸다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진실을 말하고 싶은 민서의 죄책감과 회사 기밀·생계 사이의 자기 검열
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 민서가 모니터를 끄며, 아스가르드는 흑자이고 종료 사유는 공지와 전혀 다르다고 인정한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 문전박대를 각오한 경계심에서, 내부에도 같은 편이 있다는 조심스러운 신뢰로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 민서가 잠긴 캐비닛에서 보고서 사본을 꺼내며 들을 각오가 됐느냐고 묻는 데까지만 쓰고, 보고서의 내용은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 꺼진 모니터 앞의 고백
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 민서가 쓴 판정 보고서
+  source:
+    origin: author
+    command: migrate 0.15

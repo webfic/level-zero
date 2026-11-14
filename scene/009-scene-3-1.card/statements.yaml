@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 첫 실전 공략으로 레벨 0 전투 방식을 증명하고 던전의 이상 현상을 심는다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 입장 권장 레벨 70의 몬스터 웨이브와 스탯 보정 없는 2인 파티
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 던전 입구의 레벨 제한 결계가 이준을 판정하지 못하고 통과시킨다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 실전 앞의 긴장에서, 둘의 합이 살아 있다는 확신으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 공명이 가리키는 중층으로 두 사람이 계단을 내려가는 데까지만 쓰고, 호박 결정 군락에서 벌어지는 일은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 이준을 판정 못 하는 결계
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 뿌리에 박힌 호박색 기록들
+  source:
+    origin: author
+    command: migrate 0.15

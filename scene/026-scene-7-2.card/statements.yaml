@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 레벨 0 버그와 익명 판매자, 계정 생성일 복선을 한 번에 회수한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진실을 낭독하는 이나리의 기록과 그것을 받아들여야 하는 이준의 8년
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 레벨 0은 버그가 아니라 초기 개발자가 후계자에게 관리자 키를 숨겨 넘긴 봉인이었다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 버그 계정이라는 열등감에서, 8년이 선대의 유언을 지킨 시간이었다는 수용으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 콘솔이 띄운 유서 로그와 키의 세 번째 조건을 확인하고 셋이 얼음 협곡으로 향하기로 하는 데까지만 쓰고, 협곡 공략은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 서버에 남은 개발자의 유서 로그
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 키가 요구하는 세 번째 조건
+  source:
+    origin: author
+    command: migrate 0.15

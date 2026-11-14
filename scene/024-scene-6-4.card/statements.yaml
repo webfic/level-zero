@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 현실 차단 위기를 백도어 접속으로 뚫고 계정 생성일 복선의 절반을 연다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 캡슐 강제 차단이라는 회사의 손과 그 전에 넘겨야 하는 민서의 마지막 선
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 민서가 이준의 계정이 유저 DB가 아닌 개발자 DB에 뿌리를 둔 유일 계정임을 밝힌다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 접속줄이 끊기는 공포에서, 자기 계정의 기원을 향한 떨리는 예감으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 차단 발효 직전 이준이 백도어 키를 꽂고 캡슐에 누워 개발자의 문으로 접속하는 데까지만 쓰고, 접속한 곳의 정체는 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 개발자 DB에 뿌리내린 계정
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 민서가 넘긴 일회용 백도어 키
+  source:
+    origin: author
+    command: migrate 0.15

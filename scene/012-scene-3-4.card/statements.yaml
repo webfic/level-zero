@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 1막의 단서를 정리해 도서관 개방 조건을 확정하고 두 사람의 골을 메운다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 기록 해독이 요구하는 대가와, 8년 전 이야기를 꺼내야 하는 두 사람의 침묵
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도서관의 문은 각성 NPC의 기억을 열쇠로 요구하며, 그 첫 번째 자격자가 브로크다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 승리의 여운에서, 동료의 기억을 대가로 요구받는 무거움으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 이준이 로그아웃 전에 운영사 공식 창구로 각성 NPC 보호 요청 문의를 넣는 데까지만 쓰고, 답변을 기다리는 사흘은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 기억을 열쇠로 여는 문
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 이준이 삼킨 8년 전의 밤
+  source:
+    origin: author
+    command: migrate 0.15

@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 헤임달의 압박을 거점 봉쇄로 키우고 채린의 지휘 능력을 증명한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 하우스를 격리 구역으로 선포한 결계와 안에서 길을 뚫어야 하는 두 사람
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 길드 하우스의 옛 비상 귀환진이 살아 있었고, 그 좌표 등록자가 8년 전의 이준이다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 갇힌 자의 초조함에서, 과거의 자신이 남긴 길을 밟는 기묘한 감회로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 결계가 지하에 닿기 직전 귀환진의 빛에 감싸이는 순간 하늘에 토벌령이 펼쳐지는 데까지만 쓰고, 토벌령 아래의 광장은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 8년 전 이준이 판 비상 귀환진
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 결계가 스친 이준의 예외 코드
+  source:
+    origin: author
+    command: migrate 0.15

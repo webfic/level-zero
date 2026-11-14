@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 이준과 채린의 재회로 동맹의 축을 세우고 8년의 골을 드러낸다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 잠적의 이유를 물으려는 채린과 목격한 이상 현상부터 말하려는 이준
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 채린이 몰락한 길드를 혼자 지킨 이유가 이준이 돌아올 자리를 남겨 두기 위해서였다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 죄책감 섞인 어색함에서, 등을 맡길 동료를 되찾은 안도감으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 채린이 동맹의 첫 조건으로 이준의 전력을 눈으로 확인하겠다고 선언하는 데까지만 쓰고, 실제 시험은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 이준이 말 못 한 잠적 이유
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 먼지 없는 이준의 옛 자리
+  source:
+    origin: author
+    command: migrate 0.15

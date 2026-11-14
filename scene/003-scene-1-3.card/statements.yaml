@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 현실 파트를 열어 이준의 삶의 무게와 8년 전 잠적의 실마리를 제시한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 마지막 공략을 함께하자는 채린의 제안과, 다시 얽히기를 두려워하는 이준의 회피
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 채린이 종료 공지 시각에 서버 로그가 삼 초간 비어 있었다는 이상 현상을 먼저 알고 있었다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 현실의 피로에 눌린 체념에서, 끊었던 인연에 다시 손을 뻗는 흔들림으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 통화를 끊은 이준이 캡슐에 누워 재접속 버튼을 누르는 데까지만 쓰고, 접속한 뒤 광장에서 벌어지는 일은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 삼 초의 빈 서버 로그
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 벽에 붙은 황혼 길드 스크린샷
+  source:
+    origin: author
+    command: migrate 0.15

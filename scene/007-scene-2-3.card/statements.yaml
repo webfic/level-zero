@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 히든 시나리오로 가는 첫 단서인 기록 조각을 손에 넣게 한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 종료 특수로 치솟는 호가와 두 사람의 빤한 주머니 사정
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 기록 조각의 판매자가 이력 조회조차 되지 않는 익명이며, 등록 시각이 종료 공지와 정확히 같다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 단서를 쫓는 조급함에서, 보이지 않는 조력자의 존재를 감지한 오싹함으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 두 사람이 마지막 패를 던진 순간 경매홀 문이 열리며 발키리 일행이 걸어 들어오는 데까지만 쓰고, 호가 경쟁의 결말은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 이력 없는 익명 판매자
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 공지와 같은 등록 시각
+  source:
+    origin: author
+    command: migrate 0.15

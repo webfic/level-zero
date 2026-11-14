@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 종료의 진짜 이유가 'AI 통제 불능 판정'임을 확정하고 삭제 대상을 밝힌다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 보고서를 넘기는 순간 공범이 되는 민서와, 그 선을 넘도록 설득해야 하는 이준
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 판정 보고서의 우선 삭제 목록 1순위에 브로크의 식별 번호가 올라 있다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진상을 좇는 집중에서, 아는 이름이 사형 명단에 있다는 분노로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 보고서 사본을 품에 넣은 이준이 새벽 첫차로 원룸을 향하는 데까지만 쓰고, 채린과의 대책 회의는 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 우선 삭제 목록의 브로크
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 판정 근거인 삼 초의 로그 공백
+  source:
+    origin: author
+    command: migrate 0.15

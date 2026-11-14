@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 개발자의 방을 개방해 3막 진실 공개의 무대를 마련한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 접속을 역추적해 오는 헤임달의 감시망과 콘솔 잠금을 풀어야 하는 제한 시간
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 방의 관리자 콘솔이 암호 대신 이준의 검술 숙련 서명을 요구하고, 단번에 그를 승인한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 미지의 공간에 대한 경계에서, 이 방이 자신을 기다려 왔다는 확신으로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 콘솔의 잠금이 풀리는 순간 방의 어둠 저편에서 책장 넘기는 소리가 걸어오는 데까지만 쓰고, 이나리의 등장과 증언은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 숙련 서명을 아는 콘솔
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 첫 빌드의 세계 모형
+  source:
+    origin: author
+    command: migrate 0.15

@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 목표를 '히든 시나리오로 종료 자체를 뒤집기'로 확정하고 2막 후반을 연다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진실 폭로라는 빠른 길과 세계를 지키는 공략이라는 좁은 길 사이의 선택
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 채린이 브로크의 기억을 열쇠로 쓰는 문제의 답을 내놓는다. 대가는 기억의 소거가 아니라 공유였다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 학살 앞의 분노에서, 싸울 방법을 손에 쥔 차가운 결의로
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: endState
+  value: 벽의 스크린샷을 챙긴 두 사람이 접속하자마자 대장간으로 가기로 정하고 캡슐에 눕는 데까지만 쓰고, 브로크에게 사실을 밝히는 장면은 다음 장면에 넘긴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 기억의 공유라는 열쇠 해석
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 이준이 벽에서 뗀 스크린샷
+  source:
+    origin: author
+    command: migrate 0.15

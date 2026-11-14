@@ -1,0 +1,52 @@
+- facet: description
+  value: 세계의 끝에서 관리 영역 아스가르드로 이어지는 무지개 빛 대교이자 최종 관문이다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: description
+  value: 다리 끝 관문탑에서 헤임달이 세계 전체의 로그를 내려다보며, 종료 프로토콜의 집행 권한이 이곳에 있다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 결전
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 관문
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 종료프로토콜
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: time
+  value: 황혼
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: weather
+  value: 오로라
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 발밑에서 유리처럼 울리는 빛의 다리
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: senses
+  value: 세계 가장자리에서 불어오는 무음의 바람
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 종료 프로토콜
+  value: 종료 프로토콜의 집행 권한은 비프로스트 관문탑에 있으며, 관리자 키 소지자만 관문을 열 수 있다
+  revealFrom: 31485906-f9e0-5e05-b1c6-acacffe93e10
+  source:
+    origin: author
+    command: migrate 0.15
